@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Recipe Roulette</string>
+
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="login">Log In</string>
+    <string name="go_to_signup">Don\'t have an account? Sign up</string>
+
+    <string name="signup_title">Create Account</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="signup">Sign Up</string>
+    <string name="back_to_login">Already have an account? Log in</string>
+
+    <string name="error_empty_fields">Please fill in all fields</string>
+    <string name="error_passwords_match">Passwords do not match</string>
+    <string name="error_login_failed">Login failed. Please try again.</string>
+    <string name="error_signup_failed">Sign up failed. Please try again.</string>
+
+    <string name="home_title">Home</string>
+
+    <string name="search_hint">Search recipes</string>
+    <string name="search_by_name">By Name</string>
+    <string name="search_by_ingredient">By Ingredient</string>
+    <string name="random_title">Not sure what to cook?</string>
+    <string name="shuffle">Shuffle</string>
+
+    <string name="results_title">Results for \"%1$s\"</string>
+    <string name="no_results">No recipes found. Try another search.</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="instructions">Instructions</string>
+
+    <string name="error_network">Couldn\'t load recipes. Check your connection and try again.</string>
+    <string name="error_empty_search">Type something to search</string>
+
+    <string name="favorites">Favorites</string>
+    <string name="shopping_list">Shopping List</string>
+    <string name="add_favorite">Add to Favorites</string>
+    <string name="remove_favorite">Remove from Favorites</string>
+    <string name="add_to_list">Add Ingredients to Shopping List</string>
+    <string name="favorite_added">Saved to favorites</string>
+    <string name="favorite_removed">Removed from favorites</string>
+    <string name="added_to_list">Added to your shopping list</string>
+    <string name="no_favorites">No favorites yet. Save a recipe to see it here.</string>
+    <string name="empty_list">Your shopping list is empty.</string>
+    <string name="clear_checked">Clear checked items</string>
+    <string name="delete">Delete</string>
+    <string name="error_save">Couldn\'t save. Please try again.</string>
+    <string name="error_load">Couldn\'t load your data.</string>
+
+    <string name="back">Back</string>
+    <string name="logout">Log Out</string>
+
+    <string name="shake_hint">Shake your phone for a new recipe!</string>
+</resources>

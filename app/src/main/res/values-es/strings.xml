@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ruleta de Recetas</string>
+
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="remember_me">Recordarme</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="go_to_signup">¿No tienes cuenta? Regístrate</string>
+
+    <string name="signup_title">Crear cuenta</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="signup">Registrarse</string>
+    <string name="back_to_login">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <string name="error_empty_fields">Por favor completa todos los campos</string>
+    <string name="error_passwords_match">Las contraseñas no coinciden</string>
+    <string name="error_login_failed">Error al iniciar sesión. Inténtalo de nuevo.</string>
+    <string name="error_signup_failed">Error al registrarse. Inténtalo de nuevo.</string>
+
+    <string name="home_title">Inicio</string>
+    <string name="search_hint">Buscar recetas</string>
+    <string name="search_by_name">Por nombre</string>
+    <string name="search_by_ingredient">Por ingrediente</string>
+    <string name="random_title">¿No sabes qué cocinar?</string>
+    <string name="shuffle">Mezclar</string>
+    <string name="shake_hint">¡Agita tu teléfono para una nueva receta!</string>
+
+    <string name="results_title">Resultados para \"%1$s\"</string>
+    <string name="no_results">No se encontraron recetas. Prueba otra búsqueda.</string>
+    <string name="ingredients">Ingredientes</string>
+    <string name="instructions">Instrucciones</string>
+
+    <string name="error_network">No se pudieron cargar las recetas. Revisa tu conexión e inténtalo de nuevo.</string>
+    <string name="error_empty_search">Escribe algo para buscar</string>
+
+    <string name="favorites">Favoritos</string>
+    <string name="shopping_list">Lista de compras</string>
+    <string name="add_favorite">Agregar a favoritos</string>
+    <string name="remove_favorite">Quitar de favoritos</string>
+    <string name="add_to_list">Agregar ingredientes a la lista de compras</string>
+    <string name="favorite_added">Guardado en favoritos</string>
+    <string name="favorite_removed">Eliminado de favoritos</string>
+    <string name="added_to_list">Agregado a tu lista de compras</string>
+    <string name="no_favorites">Aún no tienes favoritos. Guarda una receta para verla aquí.</string>
+    <string name="empty_list">Tu lista de compras está vacía.</string>
+    <string name="clear_checked">Borrar elementos marcados</string>
+    <string name="delete">Eliminar</string>
+    <string name="error_save">No se pudo guardar. Inténtalo de nuevo.</string>
+    <string name="error_load">No se pudieron cargar tus datos.</string>
+
+    <string name="back">Atrás</string>
+    <string name="logout">Cerrar sesión</string>
+</resources>
