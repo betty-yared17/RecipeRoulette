@@ -51,4 +51,11 @@
 
     <string name="back">Atrás</string>
     <string name="logout">Cerrar sesión</string>
+
+    <string name="shake_detected">¡Sacudida detectada! Buscando una nueva receta…</string>
+
+    <string name="switch_language">English</string>
+    <string name="browse_categories">Explorar por categoría</string>
+    <string name="watch_video">Ver en YouTube</string>
+    <string name="error_video">No se pudo abrir el video.</string>
 </resources>

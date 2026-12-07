@@ -68,3 +68,10 @@ fun ShakeEffect(onShake: () -> Unit) {
         }
     }
 }
+//short buzz so the user feels the shake was detected
+fun vibrateShort(context: Context) {
+    val vibratorManager = context.getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as android.os.VibratorManager
+    vibratorManager.defaultVibrator.vibrate(
+        android.os.VibrationEffect.createOneShot(150, android.os.VibrationEffect.DEFAULT_AMPLITUDE)
+    )
+}

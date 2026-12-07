@@ -21,6 +21,10 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.example.reciperoulette.ui.theme.RecipeRouletteTheme
 import com.google.firebase.auth.FirebaseAuth
+import android.app.LocaleManager
+import android.os.LocaleList
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalConfiguration
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -38,6 +42,9 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun AppNavigation() {
     val navController = rememberNavController()
+    val context = LocalContext.current
+    val configuration = LocalConfiguration.current
+    val current = configuration.locales[0].language
 
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route
@@ -48,6 +55,12 @@ fun AppNavigation() {
             if (showTopBar) {
                 TopAppBar(
                     title = { Text(stringResource(R.string.app_name)) },
+                    colors = TopAppBarDefaults.topAppBarColors(
+                        containerColor = MaterialTheme.colorScheme.primary,
+                        titleContentColor = MaterialTheme.colorScheme.onPrimary,
+                        navigationIconContentColor = MaterialTheme.colorScheme.onPrimary,
+                        actionIconContentColor = MaterialTheme.colorScheme.onPrimary
+                    ),
                     navigationIcon = {
                         // Back arrow everywhere except Home
                         if (currentRoute != "home") {
@@ -59,7 +72,21 @@ fun AppNavigation() {
                             }
                         }
                     },
+
                     actions = {
+                        // Switch app language (Android 13+ per-app language)
+                        TextButton(
+                            onClick = {
+                                val localeManager = context.getSystemService(LocaleManager::class.java)
+                                val next = if (current == "es") "en" else "es"
+                                localeManager.applicationLocales = LocaleList.forLanguageTags(next)
+                            },
+                            colors = ButtonDefaults.textButtonColors(
+                                contentColor = MaterialTheme.colorScheme.onPrimary
+                            )
+                        ) {
+                            Text(stringResource(R.string.switch_language))
+                        }
                         if (currentRoute != "home") {
                             IconButton(onClick = {
                                 navController.popBackStack("home", inclusive = false)

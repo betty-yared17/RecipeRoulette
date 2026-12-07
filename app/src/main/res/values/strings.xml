@@ -52,4 +52,10 @@
     <string name="logout">Log Out</string>
 
     <string name="shake_hint">Shake your phone for a new recipe!</string>
+
+    <string name="shake_detected">Shake detected! Finding a new recipe…</string>
+    <string name="switch_language">Español</string>
+    <string name="browse_categories">Browse by category</string>
+    <string name="watch_video">Watch on YouTube</string>
+    <string name="error_video">Couldn\'t open the video.</string>
 </resources>

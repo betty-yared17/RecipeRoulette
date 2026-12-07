@@ -25,8 +25,11 @@ fun ResultsScreen(type: String, query: String, onMealClick: (String) -> Unit) {
         isLoading = true
         errorMessage = ""
         try {
-            meals = if (type == "ingredient") mealManager.filterByIngredient(query)
-            else mealManager.searchByName(query)
+            meals = when (type) {
+                "ingredient" -> mealManager.filterByIngredient(query)
+                "category" -> mealManager.filterByCategory(query).map { it.copy(category = query) }
+                else -> mealManager.searchByName(query)
+            }
         } catch (e: Exception) {
             errorMessage = networkError
         }

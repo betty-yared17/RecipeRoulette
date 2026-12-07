@@ -29,6 +29,16 @@ fun LoginScreen(onLoginSuccess: () -> Unit, onSignUpClick: () -> Unit) {
     val emptyFieldsError = stringResource(R.string.error_empty_fields)
     val loginFailedError = stringResource(R.string.error_login_failed)
 
+    LaunchedEffect(Unit) {
+        val user = auth.currentUser
+        if (user != null) {
+            if (savedRemember) {
+                onLoginSuccess()
+            } else {
+                auth.signOut()
+            }
+        }
+    }
     Column(
         modifier = Modifier.fillMaxSize().padding(24.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
